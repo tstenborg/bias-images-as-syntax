@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+title: "BIAS (Bias Images As Syntax): An AI Co-designed Esolang with Python and TypeScript Interpreters"
+message: "If you use this repository, please cite it using these metadata."
+type: software
+authors:
+  - given-names: "Travis N."
+    family-names: Stenborg
+    orcid: "https://orcid.org/0000-0002-2693-9628"
+url: "https://github.com/tstenborg/bias-images-as-syntax"
+abstract: >-
+  "This repository holds digital resources associated with the article 'BIAS \
+  (Bias Images As Syntax): An AI Co-designed Esolang with Python and \
+  TypeScript Interpreters'. That article describes a new programming language, \
+  BIAS, which encodes programs as astronomical CCD bias frames. BIAS can be \
+  used for general-purpose programming but was primarily developed as an \
+  exercise in AI co-design and experimental programming."
+keywords:
+  - astronomy
+  - esolang
+  - interpreter
+license: "Apache-2.0"
+preferred-citation:
+  authors:
+    - given-names: "Travis N."
+      family-names: Stenborg
+  collection-title: "Astronomical Data Analysis Software and Systems XXXVI"
+  conference:
+    # "conference, name" appears in BibTeX format only, as "series".
+    name: "Astronomical Society of the Pacific Conference Series, volume TBD"
+  doi: TBD
+  editors:
+    # "editors" appear in BibTeX format only, as "editor".
+    - given-names: TBD
+      family-names: TBD
+    - given-names: TBD
+      family-names: TBD
+  end: 4  # Last page number.
+  # "notes" values should be formatted as single lines.
+  notes: "Proceedings of Astronomical Data Analysis Software and Systems (ADASS) XXXVI, a conference held in Perth, Australia, 01 to 05 Nov, 2026."
+  publisher:
+    # "publisher, name" appears in BibTeX format only, as "publisher".
+    name: "Astronomical Society of the Pacific"
+  start: 1  # First page number.
+  title: "BIAS (Bias Images As Syntax): An AI Co-designed Esolang with Python and TypeScript Interpreters"
+  type: "conference-paper"
+  volume: TBD  # Appears in APA format only.
+  year: 2027
+  status: "submitted"

@@ -1,0 +1,20 @@
+# Ignore Node.js / TypeScript modules.
+node_modules/
+
+# Ignore Python cache files.
+__pycache__/
+*.pyc
+
+# Ignore Python virtual environments.
+.venv/
+
+# Ignore TypeScript build artifacts.
+**/*.js
+**/*.js.map
+**/*.d.ts
+**/*.d.ts.map
+
+# Ignore environment variables and secrets.
+.env
+*.env
+*.env.*

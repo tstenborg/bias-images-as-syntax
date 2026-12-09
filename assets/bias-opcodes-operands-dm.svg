@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- jscpd:ignore-start -->
+<svg height="416"  width="559" viewBox="0 0 559 416" aria-label="Diagram of a BIAS program instruction showing how opcode and operands are encoded and ordered." role="img" version="1.1" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><marker id="Dot" overflow="visible" markerHeight="0.60000002" markerWidth="0.60000002" orient="auto" preserveAspectRatio="xMidYMid" viewBox="0 0 1 1"><path transform="scale(.5)" d="m5 0c0 2.76-2.24 5-5 5s-5-2.24-5-5 2.3-5 5-5c2.76 0 5 2.24 5 5z" fill="context-stroke" fill-rule="evenodd"/></marker><marker id="Arrow1Mend37905847230" overflow="visible" markerHeight="5.1430001" markerWidth="9.0002499" orient="auto" preserveAspectRatio="xMidYMid" viewBox="0 0 8.886927 5.078244"><path transform="matrix(-.4 0 0 -.4 -4 0)" d="m0 0 5-5-17.5 5 17.5 5z" fill="#ce1127" fill-rule="evenodd" stroke="#ce1127" stroke-width="1pt"/></marker></defs><g transform="translate(-583.28 1175.1)"><image x="687.48" y="-1108.8" width="327" height="296" preserveAspectRatio="xMidYMid" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUcAAAEoCAYAAADL6zPkAAAABHNCSVQICAgIfAhkiAAADR5JREFU
+eJzt2MtuFOfahuHnq03vu91gbNwOO1shCQpEQoqUKBHDzHMKObwcRMYIIsggYBlFSkwC2ODY2ODe
+1ub7B/nJ6J2swXpbS74vqcePuqr6rqoOP/30U/zxxx/lKYSg27dva2try3W3qipNp1MVReG622q1
+NBwOlWWZ6+76+rquXLniuilJ8/nc/RiXZanT01MtFgvX3YODA+3s7Gg2m7nubmxsuJ/bGKNms5n7
+uZ3NZnr16pUmk4nrbuK6BgD/I4gjABiIIwAYiCMAGIgjABiIIwAYiCMAGIgjABiIIwAYiCMAGIgj
+ABiIIwAYiCMAGIgjABiIIwAYiCMAGIgjABiIIwAYiCMAGIgjABiIIwAYiCMAGIgjABiIIwAYiCMA
+GIgjABiIIwAYsizL1G63XUdDCOp0Oup0Oq678/lch4eHev/+vevucDjUcDhUmqauu/v7+9rb23Pd
+lKQ8z5VlmetmWZYaj8cqisJ1N4Sg7e1t103pn+97fHzsvtvtdrWysuK+2Wg03M9t1mg01O/3XUcl
+qd/vazAYuG6+e/dOJycnOjg4cN2t61pXrlxxD8bu7q4ePHjguhlC0NramvsPqKoqzedzVVXluru9
+va179+6p1+u57u7s7Ojx48eum2ma6ubNm7p06ZLrbghB165dU5L4vuj6/lr/XwhhGbNL212WGKNi
+jOz+l4UQzt215enD8fU+xvznCAAG4ggABuIIAAbiCAAG4ggABuIIAAbiCAAG4ggABuIIAAbiCAAG
+4ggABuIIAAbiCAAG4ggABuIIAAbiCAAG4ggABuIIAAbiCAAG4ggABuIIAAbiCAAG4ggABuIIAAbi
+CAAG4ggABuIIAIZsNBrpm2++cR+OMerg4MB1s6oqjUYjra6uuu5eunRJ169fV7vddt39+eef9fDh
+Q9dNSWq322o2m66bMUaVZam6rl13X758qX6/r8Fg4Lo7n89148YN180QgobD4VLObV3XqqrKdTdb
+XV3VnTt3XEdjjPrtt9/04sUL1908z7W6uqpWq+W6e+HCBW1sbLhfVPP5XDs7O66byxRjdN8sikI3
+b97UcDh03V1bW9NoNHLdDCGo1+spz3PX3bqutVgs3OPIazUAGIgjABiIIwAYiCMAGIgjABiIIwAY
+iCMAGIgjABiIIwAYiCMAGIgjABiIIwAYiCMAGIgjABiIIwAYiCMAGIgjABiIIwAYiCMAGIgjABiI
+IwAYiCMAGIgjABiIIwAYiCMAGIgjABiIIwAYsrIsNZ1OXUdjjHr//r1OTk5cd7MsU13XarVarruS
+tL6+rrquXTeLonDdO49CCEqSREni+5wxmUy0v7/vuhlCUKfTUbPZdN3NskydTkd5nvvuvn37Vs+e
+PXMdjTHq4cOH2tnZcd0NISjPc/cLeXt7W0VRaDAYuO4eHh667p1HaZqq2Wyq3W677j59+lS//PKL
+66b0z/dN09R1c3NzU99//722t7ddd7PZbKajoyPX0RijXr58qb29PdfdD9vL8Pnnn7s/yY3HY9e9
+8yiEoCzLlGWZ6+7h4aEePXrkurksN2/e1HfffeceZf5zBAADcQQAA3EEAANxBAADcQQAA3EEAANx
+BAADcQQAA3EEAANxBAADcQQAA3EEAANxBAADcQQAA3EEAANxBAADcQQAA3EEAANxBAADcQQAA3EE
+AANxBAADcQQAA3EEAANxBAADcQQAA3EEAEOWpqnyPHcfTpLz0+WyLDWZTNRoNFx3F4uF69551Gw2
+denSJa2trbnu9no9171lquta4/FYp6enrrtZlmXqdruuozFG5XmuGKPr7rIsFgsdHR25x+rs7Mx1
+b9lCCO6bKysr+uyzzzQajVx3Hzx44Lq3TIvFQq9fv9ZgMHDdzUIIStPUdTTGuJQLeVnqulZRFCqK
+wnW3qirXvfMoyzJ1Oh33B4xlvO0tS4xRRVFoPp+77p6fd1sA+A8QRwAwEEcAMBBHADAQRwAwEEcA
+MBBHADAQRwAwEEcAMBBHADAQRwAwEEcAMBBHADAQRwAwEEcAMBBHADAQRwAwEEcAMBBHADAQRwAw
+EEcAMBBHADAQRwAwEEcAMBBHADAQRwAwEEcAMGTdblej0ch9+JNPPtF8PnfdTNNU/X5fzWbTdTfL
+MoUQNJlMXHc//fRT/fDDD66bMUbt7+/r7du3rrvNZlMbGxvqdruuu1tbW9rf39e7d+9cd5Mk0d27
+d903V1dXNRgMXHebzaZCCNrf33fdDdPpNHr/aGOM+vXXX/XHH3+47rZaLV2/ft395L58+VKPHj3S
+eDx23f3iiy/09ddfu27Wda379+9rd3fXdXc4HOqrr75yv9G/fv1au7u7ms1mrruTycT9ekrTVHfu
+3NG1a9dcd4+OjnT//n0dHBy47vJaDQAG4ggABuIIAAbiCAAG4ggABuIIAAbiCAAG4ggABuIIAAbi
+CAAG4ggABuIIAAbiCAAG4ggABuIIAAbiCAAG4ggABuIIAAbiCAAG4ggABuIIAAbiCAAG4ggABuII
+AAbiCAAG4ggABuIIAIZMkmKMrqMxxn8/y9hdhhDCUnbP07mt61p1XbvvLuuawn9X9urVKz158sR9
++M8//9SbN29cN3u9nobDoRqNhutuWZZqNBpqt9uuu9PpVH/99ZfrZlVVevLkiR4/fuy622w2tbu7
+q06n47rbarXU7/eVpqnrbozRfTNNU00mEx0dHbnunp2dqdVqaTgcuu5mx8fHevr0qeuoJB0dHen9
++/eum9PpVOPxWIPBwHW3rmtlWeYe5cVi4X4DqqpKe3t7evbsmevusly9elVffvmle5QbjYaazabr
+ZpIkms/n7r/b2WymRqOhXq/nust/jgBgII4AYCCOAGAgjgBgII4AYCCOAGAgjgBgII4AYCCOAGAg
+jgBgII4AYCCOAGAgjgBgII4AYCCOAGAgjgBgII4AYCCOAGAgjgBgII4AYCCOAGAgjgBgII4AYCCO
+AGAgjgBgII4AYCCOAGDI0jRVq9VyH242m5rP566bjUZDeZ4rz3PX3TzP1Ww2XTclqd1uq9vtum5W
+VeV+fJcpxqiqqlRVletunudaWVlx3QwhqNVquZ/fsiwl/XOsPWX9fl9Xr151HY0xLiUYg8FAq6ur
+unjxoutulmWaz+daLBauuxsbG+7ntixLDYdD180PQgjum1VVaTqduu9ubW3p7t277rtVVamua9fN
+LMsUQvg3km67eZ6r3++7jkrS2dmZZrOZ62a73f7346koCvV6Pfc4rqysaHV11XWzKIqlvIksS4xR
+ZVmqKArX3Xa7rdFo5LoZY9TZ2Zn7zeDD78Y7yvznCAAG4ggABuIIAAbiCAAG4ggABuIIAAbiCAAG
+4ggABuIIAAbiCAAG4ggABuIIAAbiCAAG4ggABuIIAAbiCAAG4ggABuIIAAbiCAAG4ggABuIIAAbi
+CAAG4ggABuIIAAbiCAAG4ggABuIIAIasrmstFgv34eFwqF6v57rZbrfV6XSUJL73hBCC6rpWXdeu
+u4eHhzo7O3PdrKpKknTjxg3X3bquVRSF+zHe3NzU1taW2u22626n09Hx8bHrpvTPtZznuetmp9PR
+lStXdOHCBdfdrCxLTSYT19EQgra3tzUajVx3JSlJEoUQXDdDCKqqSmVZuu7u7u7q999/d92UpDzP
+9e2337puFkWhk5MTzedz193t7W3du3fP/UZ/dnamvb09180kSXT58mUNh0PX3U6no83NTfeHmizG
+6H63DSGo0Wi4X1AxxqU8XXzYjjG6bs5mM/enixCC1tfX1e/3XXcXi4UWi4X7ja/T6ajf77tfy7PZ
+zP1GkCSJYoz+kcoydbtd9ydW/nMEAANxBAADcQQAA3EEAANxBAADcQQAA3EEAANxBAADcQQAA3EE
+AANxBAADcQQAA3EEAANxBAADcQQAA3EEAANxBAADcQQAA3EEAANxBAADcQQAA3EEAANxBAADcQQA
+A3EEAANxBAADcQQAQzabzXR8fOw6GkLQ7u6u9vf3XXdjjCrLUjFG1912u63Lly8ryzLX3fF4rOfP
+n7tuJkmia9eu6aOPPnLdnU6nev78ud69e+e6m+e53rx5o9PTU9fd8XisoihcN5Mk0dHRkabTqetu
+u91WkiTqdruuu9l0OtXh4aHrqCS9ePFCZVm6bsYYVVWVexxv3bql27dv6+LFi667Jycnevbsmetm
+kiT6+OOPdevWLdfdD1H8+++/XXfTNNWrV68UQnDdDSEoSfxf/F6/fu2+2e/31ev13B8ueK0GAANx
+BAADcQQAA3EEAANxBAADcQQAA3EEAANxBAADcQQAA3EEAANxBAADcQQAA3EEAANxBAADcQQAA3EE
+AANxBAADcQQAA3EEAANxBAADcQQAA3EEAANxBAADcQQAA3EEAANxBAADcQQAQxZCUJqm7sMhBPfN
+ZYkxqqoqlWXpvu19btM0/ff7eqqqSjFGxRhddz/seV/PSZIoSc7Hs02SJEu5pv4PRKiRUOGyx5sA
+AAAASUVORK5CYII=
+"/><g fill="#F0F6FC" font-family="Segoe UI Variable, Segoe UI, system-ui, sans-serif" font-size="21px" stroke-width=".74157"><text x="714.55762" y="-773.63049" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variation-settings:'opsz' 36;line-height:125%" xml:space="preserve"><tspan x="775" y="-773.630" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variation-settings:'opsz' 36">operand ordering</tspan></text><text x="1020.1942" y="-1143.8846" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variation-settings:'opsz' 36;line-height:125%" xml:space="preserve"><tspan x="1045" y="-1143.885" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variation-settings:'opsz' 36">opcode</tspan></text><text x="586.05212" y="-1143.8846" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variation-settings:'opsz' 36;line-height:125%" xml:space="preserve"><tspan x="611" y="-1143.885" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variation-settings:'opsz' 36">operands</tspan></text></g><g fill="none" stroke="#ce1127"><g><path d="m999.97-970.65a149.19 144.54 0 0 1-74.595 125.18 149.19 144.54 0 0 1-149.19-1e-5 149.19 144.54 0 0 1-74.595-125.18" marker-end="url(#Arrow1Mend37905847230)" stroke-width="4.9606"/><path d="m656.22-1135.5 91.921 143.73" marker-end="url(#Dot)" stroke-width="4.7924"/><path d="m657.57-1134.2 208.06 232.54" marker-end="url(#Dot)" stroke-width="5.3123"/><path d="m657.83-1133.6 297.56 141.56" marker-end="url(#Dot)" stroke-width="5.3452"/><path d="m1081.7-1132.7-193.78 89.95" marker-end="url(#Dot)" stroke-width="5.6693"/></g></g></g>
+</svg>
+<!-- jscpd:ignore-end -->
