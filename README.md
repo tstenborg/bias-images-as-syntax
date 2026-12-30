@@ -308,7 +308,7 @@ implementation planning aid. BIAS was conceived by the author.
    Syst. XXXVI_, in Astronomical Society of the Pacific Conference Series,
    (submitted).
 
-2. _Microsoft Copilot_. (2026). Microsoft. Accessed: 18&ndash;19 September 2026.
+2. _Microsoft Copilot_. (2026). Microsoft. Accessed: 18&ndash;19 Sep. 2026.
    [AI model output, Microsoft Copilot application (cloud‑based service)]
    Available:
    [Download the Microsoft Copilot app](https://www.microsoft.com/en-us/copilot/download-copilot-app).
